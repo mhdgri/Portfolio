@@ -1,8 +1,8 @@
 // src/pages/Contact.jsx
 import { motion } from "framer-motion";
-import { FaEnvelope, FaMapMarkerAlt, FaLinkedin, FaGithub } from "react-icons/fa";
+import { FaEnvelope, FaMapMarkerAlt, FaLinkedin } from "react-icons/fa";
 import { FiDownload } from "react-icons/fi";
-import { EMAIL, CV_URL, LINKEDIN_URL, GITHUB_URL } from "../config";
+import { EMAIL, CV_URL, LINKEDIN_URL } from "../config";
 import { useState } from "react";
 import SEO from "../components/SEO";
 
@@ -203,16 +203,6 @@ export default function Contact() {
           </motion.form>
 
           <div className="flex justify-center gap-6 mt-12">
-            <motion.a
-              whileHover={{ y: -3 }}
-              href={GITHUB_URL}
-              aria-label="Visiter le profil GitHub de Mohamed Guerroui"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-700 hover:text-blue-600 transition text-3xl"
-            >
-              <FaGithub />
-            </motion.a>
             <motion.a
               whileHover={{ y: -3 }}
               href={LINKEDIN_URL}

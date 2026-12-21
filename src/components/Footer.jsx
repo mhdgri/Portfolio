@@ -1,7 +1,7 @@
 // src/components/Footer.jsx
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { LINKEDIN_URL, GITHUB_URL } from "../config";
+import { FaLinkedin } from "react-icons/fa";
+import { LINKEDIN_URL } from "../config";
 
 export default function Footer() {
   return (
@@ -23,16 +23,6 @@ export default function Footer() {
           </a>
         </div>
         <div className="flex gap-6">
-        <motion.a
-          whileHover={{ y: -2 }}
-          href={GITHUB_URL}
-          aria-label="Ouvrir le profil GitHub de Mohamed Guerroui"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-xl hover:text-white"
-        >
-          <FaGithub />
-        </motion.a>
         <motion.a
           whileHover={{ y: -2 }}
           href={LINKEDIN_URL}
